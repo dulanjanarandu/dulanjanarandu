@@ -96,14 +96,6 @@
 
 ---
 
-## 📈 Profile Summary
-
-<div align="center">
-  <div style="display: flex; justify-content: center; gap: 20px;">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ishankalindu&theme=radical" alt="Profile Summary Card" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishankalindu&layout=compact&theme=radical" alt="Most Used Languages" />
-  </div>
-</div>
 
 ---
 
